@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  </head>
+  <body>
+    <nav>
+        <a href="#" class="logo">SmartNav</a>
+        <div class="search-container">
+          <input
+            type="text"
+            class="search-bar"
+            placeholder="Search..."
+            id="searchInput"
+          />
+          <button class="search-btn" id="searchBtn">&#x1F50D;</button>
+        </div>
+        <div class="button">
+          <button type="button" class="btn btn-primary">Hello,Sign in!</button>
+        </div>
+      </nav>
+    <!---Dropdown-->
+    <div class="line" >
+    <div class="dropdown">
+      <div class="caret">
+     <button>লেখক</button>
+     <i class="fa-solid fa-caret-down" style="margin-left: 18px;"></i>
+    </div>
+     <div class="dropdown-content">
+      <a href="#">হুমায়ূন আহমেদ</a>
+      <a href="#">সমরেশ মজুমদার</a>
+      <a href="#">রবীন্দ্রনাথ ঠাকুর</a>
+      <a href="#"> আনিসুল হক</a>
+      <a href="#"> সত্যজিৎ রায়</a>
+     </div>
+    </div>
+    <div class="dropdown">
+      <div class="caret">
+      <button>বিষয় </button>
+      <i class="fa-solid fa-caret-down" style="margin-left: 18px;"></i>
+    </div>
+      <div class="dropdown-content">
+       <a href="#">অতিরিক্ত ছাড়</a>
+       <a href="#">বইমেলা ২০২৪</a>
+       <a href="#">ইসলামি বই</a>
+       <a href="#">উপন্যাস</a>  
+       <a href="#">  ভাষা ও অভিধান</a> 
+       <a href="#">   ভ্রমণ ও প্রবাস</a>             
+      </div>
+     </div>
+     <div class="dropdown">
+      <div class="caret">
+      <button>প্রকাশনী</button>
+      <i class="fa-solid fa-caret-down" style="margin-left: 18px;"></i>
+    </div>
+      <div class="dropdown-content">
+       <a href="#"> প্রথমা প্রকাশন</a>
+       <a href="#"> বাংলা একাডেমি</a>
+       <a href="#">ঐতিহ্য</a>
+       <a href="#"> ইসলামিক ফাউন্ডেশন</a>
+       <a href="#">  বাতিঘর প্রকাশনী</a>
+       <a href="#"> বিশ্বসাহিত্য কেন্দ্র</a>
+      </div>
+     </div>
+     <div class="dropdown">
+      <button>বইমেলা ২০২৪ </button>
+     </div>
+     <div class="dropdown">
+      <button>ই-বুক</button>      
+     </div>
+     <div class="dropdown">
+      <button>ইসলামি বই</button>    
+     </div>
+     <div class="dropdown">
+      <button>ইংরেজি ভাষার বই</button>     
+     </div>
+     <div class="dropdown">
+      <button>পশ্চিমবঙ্গের বই</button>  
+     </div>
+     <div class="dropdown">
+      <button>ভর্তি প্রস্তুতি</button>     
+     </div>   
+     <div class="dropdown">
+      <button>প্যারালাল TEXT</button>
+     </div>
+     <div class="dropdown">
+      <button>অতিরিক্ত ছাড়ের বই</button>
+     </div>
+    </div>
+    <!---carousal-->
+  <div  class="container">
+    <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="radio"  data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="slide1"></button>
+        <button type="radio" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="slide2"></button>
+        <button type="radio" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="slide3"></button>
+        <button type="radio" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="slide3"></button>
+        <button type="radio" data-bs-target="#carouselExampleDark" data-bs-slide-to="4" aria-label="slide3"></button>
+      </div>
+      <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="1000">
+            <img src="Photo/1.webp" alt="..." >
+          </div>
+          
+        <div class="carousel-item " data-bs-interval="1500">
+          <img src="Photo/2.webp"  alt="..." >
+        </div>
+     
+      <div class="carousel-item " data-bs-interval="1500">
+        <img src="Photo/3.webp"  alt="..."  style="height: 300px; width:100% ;">
+      </div>
+
+    <div class="carousel-item " data-bs-interval="1500">
+      <img src="Photo/4.webp"  alt="..." >
+    </div>
+      <div class="carousel-item " data-bs-interval="1500">
+        <img src="Photo/5.webp"  alt="..." >    
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+   <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+   <span class="visually-hidden">Previous</span>
+    </button>
+  </div>
+</div><br>
+<!---Flash sale-->
+
+<div  class="container">
+  <div class="abc" style=" background-image: url('C:/Users/Asus/Desktop/New Folder/Book/background.jpg');">
+<h5 style="margin-left: 10px;">FLASH SALES</h5>
+<div class="product-card" >
+  <img class="product-image" src="flash sale/1.jpg" alt="Product Image"  >
+  <h3 class="product-title"> Perfumance</h3>
+  <p class="product-price"><del>৳400</del>  <b>৳340</b> <span style="color: rgb(255, 0, 0);">25% OFF</span></p>
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+<div class="product-card">
+  <img class="product-image" src="flash sale/2.jpg" alt="Product Image" style="width: 180px;">
+  <h3 class="product-title">Sample Product</h3>
+  <p class="product-price"> <del>৳600</del> <b>৳460</b> <span style="color: rgb(255, 0, 0);">15% OFF</span></p>
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+<div class="product-card">
+  <img class="product-image" src="flash sale/3.jpg" alt="Product Image">
+  <h3 class="product-title">Sample Product</h3>
+  <p class="product-price"> <del>৳700</del> <b>৳550</b> <span style="color: rgb(255, 0, 0);">30% OFF</span></p>
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+<div class="product-card">
+  <img class="product-image" src="flash sale/4.jpg" alt="Product Image">
+  <h3 class="product-title">Sample Product</h3>
+  <p class="product-price"><del>৳850</del> <b>৳650</b> <span style="color: rgb(255, 0, 0);">20% OFF</span></p>
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+<div class="product-card">
+  <img class="product-image" src="flash sale/1.png" alt="Product Image">
+  <h3 class="product-title">Sample Product</h3>
+  <p class="product-price"><del>৳999</del> <b>৳850</b> <span style="color: rgb(255, 0, 0);">10% OFF</span></p> 
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+<div class="product-card">
+  <img class="product-image" src="flash sale/4.jpeg" alt="Product Image" style="width: 180px;">
+  <h3 class="product-title">Sample Product</h3>
+  <p class="product-price"><del>৳720</del> <b>৳540</b> <span style="color: rgb(255, 0, 0);">18% OFF</span></p>
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+</div>
+</div><br>
+<!--Islami book-->
+<div class="container">
+  <div class="category">
+      <h3>ইসলামি বই</h3>
+      <div class="books">
+          <div class="book">
+              <img src="Book/book1.png" alt="Book 1">
+              <p>সীরাতে রাসূল</p>
+          </div>
+          <div class="book">
+              <img src="Book/book2.png" alt="Book 2">
+              <p>কুরআন ও তাফসীর</p>
+          </div>
+          <div class="book">
+              <img src="Book/book3.jpg" alt="Book 3">
+              <p>ইসলামি আদর্শ ও মতবাদ</p>
+          </div>
+          <div class="book">
+              <img src="Book/book4.jpg" alt="Book 4">
+              <p>দোয়া, দরুদ ও জিকির</p>
+          </div>
+      </div>
+      <a href="#" class="see-more">See More &gt;</a>
+  </div>
+
+  <div class="category">
+      <h3>একাডেমিক বই</h3>
+      <div class="books">
+          <div class="book">
+              <img src="Book/book5.png" alt="Book 5">
+              <p>বিজ্ঞান প্রথম বর্ষ</p>
+          </div>
+          <div class="book">
+              <img src="Book/book6.jpg" alt="Book 6">
+              <p>মানবিক প্রথম বর্ষ</p>
+          </div>
+          <div class="book">
+              <img src="Book/book7.jpg" alt="Book 7">
+              <p>ব্যবসায় শিক্ষা প্রথম বর্ষ</p>
+          </div>
+          <div class="book">
+              <img src="Book/book8.jpg" alt="Book 8">
+              <p>মাদ্রাসার বই</p>
+          </div>
+      </div>
+      <a href="#" class="see-more">See More &gt;</a>
+  </div>
+
+  <div class="category">
+    <h3>ভাষা ও অভিধান বই</h3>
+    <div class="books">
+        <div class="book">
+            <img src="Book/1.jpg" alt="Book 5">
+            <p>ভাষা শিক্ষা ও ব্যাকরণ</p>
+        </div>
+        <div class="book">
+            <img src="Book/2.png" alt="Book 6">
+            <p>অভিধান</p>
+        </div>
+        <div class="book">
+            <img src="Book/3.jpg" alt="Book 7">
+            <p>ভাষা বিষয়ক গবেষণা</p>
+        </div>
+        <div class="book">
+            <img src="Book/4.jpg" alt="Book 8">
+            <p>ভাষা বিষয়ক বিভিন্ন বই</p>
+        </div>
+    </div>
+    <a href="#" class="see-more">See More &gt;</a>
+</div>
+<div class="category">
+  <h3>উপন্যাসের বই</h3>
+  <div class="books">
+      <div class="book">
+          <img src="Book/5.jpg" alt="Book 5">
+          <p>সমকালীন উপন্যাস</p>
+      </div>
+      <div class="book">
+          <img src="Book/6.jpg" alt="Book 6">
+          <p>চিরায়ত উপন্যাস</p>
+      </div>
+      <div class="book">
+          <img src="Book/7.jpg" alt="Book 7">
+          <p>অনুবাদ উপন্যাস</p>
+      </div>
+      <div class="book">
+          <img src="Book/8.gif" alt="Book 8">
+          <p>শিশু-কিশোর উপন্যাস</p>
+      </div>
+  </div>
+  <a href="#" class="see-more">See More &gt;</a>
+</div>
+</div><br>
+<!---collection-->
+<div class="container">
+  <div class="categorys">
+    <h3>Winter Collections</h3>
+    <div class="Collections">
+    <div class="Collection">
+      <img src="Book/a.png" alt="pic" >
+      <p>Comforters</p>
+    </div>
+    <div class="Collection">
+      <img src="Book/b.png" alt="pic">
+      <p>Electric Kettle</p>
+    </div>
+    <div class="Collection">
+      <img src="Book/c.png" alt="pic">
+      <p>Moiztarizers</p>
+    </div>
+    <div class="Collection">
+      <img src="Book/d.png" alt="pic">
+      <p>Water Heaters</p>
+    </div>
+  </div>
+  <a href="#" class="see-more">See More &gt;</a>
+</div>
+<div class="categorys" >
+  <h3>Beauty & Health Product</h3>
+  <div class="Collections">
+  <div class="Collection">
+    <img src="Book/e.png" alt="pic" style="background-color: rgb(188, 183, 251);">
+    <p>Comforters</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/f.png" alt="pic"style="background-color: rgb(188, 183, 251);">
+    <p>Electric Kettle</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/g.png" alt="pic"style="background-color: rgb(188, 183, 251);">
+    <p>Moiztarizers</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/h.png" alt="pic"style="background-color: rgb(188, 183, 251);">
+    <p>Water Heaters</p>
+  </div>
+</div>
+<a href="#" class="see-more">See More &gt;</a>
+</div>
+<div class="categorys" >
+  <h3>Infant & kidz zone</h3>
+  <div class="Collections">
+  <div class="Collection">
+    <img src="Book/i.png" alt="pic"style="background-color: rgb(234, 238, 201);" >
+    <p>Comforters</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/j.png" alt="pic"style="background-color: rgb(234, 238, 201);">
+    <p>Electric Kettle</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/k.png" alt="pic"style="background-color: rgb(234, 238, 201);">
+    <p>Moiztarizers</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/l.png" alt="pic"style="background-color: rgb(234, 238, 201);">
+    <p>Water Heaters</p>
+  </div>
+</div>
+<a href="#" class="see-more">See More &gt;</a>
+</div>
+<div class="categorys" >
+  <h3>Grocery & Organic Food</h3>
+  <div class="Collections">
+  <div class="Collection">
+    <img src="Book/m.png" alt="pic" style="background-color: rgb(201, 201, 238);">
+    <p>Comforters</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/n.png" alt="pic"style="background-color: rgb(201, 201, 238);">
+    <p>Electric Kettle</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/o.png" alt="pic"style="background-color: rgb(201, 201, 238);">
+    <p>Moiztarizers</p>
+  </div>
+  <div class="Collection">
+    <img src="Book/p.png" alt="pic"style="background-color: rgb(201, 201, 238);">
+    <p>Water Heaters</p>
+  </div>
+</div>
+<a href="#" class="see-more">See More &gt;</a>
+</div>
+</div><br>
+<!--Featured Categories-->
+<div class="container">
+  <h3>Featured Categories</h3><br>
+  <div class="Featured">
+    <div class="Feature">
+    <img src="Book/collage.webp" alt="pic"  style="margin-bottom: 10px;" class="Image">
+    <a href="" class="name" style="margin-left: 33px;">College</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/school.webp" alt="pic" style="margin-bottom: 10px;">
+    <a href="" class="name"  style="margin-left: 39px;">School</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/polytechnic.webp" alt="pic"style="margin-bottom: 10px;">
+    <a href="" class="name">Polytechnic</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/university.webp" alt="pic"style="margin-bottom: 10px;">
+    <a href="" class="name">University</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/madrasha.webp" alt="pic"style="margin-bottom: 10px;">
+    <a href="" class="name">Madrasha</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/admission.webp" alt="pic"style="margin-bottom: 10px;">
+    <a href="" class="name">Admission</a>
+  </div>
+  <div class="Feature">
+    <img src="Book/medical.webp" alt="pic"style="margin-bottom: 10px;">
+    <a href="" class="name"style="margin-left: 37px;">Medical</a>
+  </div>
+  </div>
+</div>
+<br>
+<!---Popular authors-->
+<div class="container">
+  <div class="row">
+  <h3><center>Popular Authors</center></h3>
+  <div class="Featured">
+    <div class="Feature">
+    <img src="Book/16.jpg" alt="pic"  style="margin-bottom: 10px; border-radius: 50%; border: 2px solid rgb(203, 200, 196); "  >
+    <a href="" class="name" style="margin-left: 21px; justify-content: center;">Ayman Sadique</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/11.jpg" alt="pic" style="margin-bottom: 10px; border-radius: 50%; border: 2px solid rgb(203, 200, 196);">
+    <a href="" class="name"  style="margin-left: 19px;">Humayun Ahmed</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/12.jpg" alt="pic"style="margin-bottom: 10px;border-radius: 50%; border: 2px solid rgb(203, 200, 196);">
+    <a href="" class="name" style="margin-left: 5px;">Udbhash & Ummesh</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/13.jpg" alt="pic"style="margin-bottom: 10px;border-radius: 50%; border: 2px solid rgb(203, 200, 196);">
+    <a href="" class="name" style="margin-left: 12px;">Munzerin Shaheed</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/14.jpg" alt="pic"style="margin-bottom: 10px;border-radius: 50%; border: 2px solid rgb(203, 200, 196);">
+    <a href="" class="name" style="margin-left: 35px;">Arif Azad</a>
+    </div>
+    <div class="Feature">
+    <img src="Book/15.jpg" alt="pic"style="margin-bottom: 10px;border-radius: 50%; border: 2px solid rgb(203, 200, 196);">
+    <a href="" class="name"style="margin-left: 12px;">Antik Mahmud</a>
+  </div>
+  </div>
+</div>
+</div>
+<br>
+<!---footer-->
+<div class="row" style="background-color: rgb(231, 231, 231); margin-top: 30px;">
+  <div class="col-lg-3" style="margin-left: 60px;">
+     <h2 style="color: rgb(3, 101, 30); margin-top: 30px;" ><strong>অন্যরকম</strong></h2>
+     <p style="font-size: 10px; margin-left: 78px;">ওয়েব সার্ভিস লিঃ</p>
+     <p style="font-size: 13px;">Customer care</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;" >Contact us at<strong> Live Chat</strong></p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;" >Send us an email:</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;" ><strong>care.896@gmail.com</strong></p>
+     <p style="font-size: 13px;margin-left: 40px;">To be a seller!Email us</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;" ><strong>seller12@gmail.com</strong></p>
+     <p style="font-size: 13px;margin-left: 40px;"> Corporate Sales Only</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;"><strong>01854714705</strong> (Whatsapp Message)</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;"><strong>sales@rokomari.com</strong></p>
+     <p style="font-size: 13px;margin-left: 40px;">Retailer Only</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;"><strong>01745645645</strong>(Whatsapp Message)</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;">wholesale@gmail.com</p>
+     <p style="font-size: 13px;margin-left: 40px;">Address:2/1/E, Eden Center, Arambag, Motijheel, Dhaka-1000</p>
+     <p style="font-size: 13px;margin-left: 40px;">Email Us</p>
+     <p style="font-size: 13px; margin-top: -14px; margin-left: 40px;"><strong>admin@rokomari.com</strong></p>
+    </div>
+  <div class="col-sm-2">
+      <h6 style=" margin-top: 30px; margin-left: 17px;" >Home</h6>
+      <ul>
+        <li style="font-size: 13px; "><a href="#" class="text-dark text-decoration-none ">Books</a></li>
+        <li ><a href="#" class="text-decoration-none " style="font-size: 13px; margin-top: -1px; color: rgb(57, 57, 58);">Electronics</a></li>
+        <li ><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Accessories</a></li>
+        <li><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Gift Voucher</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Stationery</a></li>
+      </ul>
+      <h6 style=" margin-top: 30px; margin-left: 17px;" >Shop by</h6>
+      <ul>
+        <li style="font-size: 13px; "><a href="#" class="text-dark text-decoration-none ">Book Category</a></li>
+        <li ><a href="#" class="text-decoration-none " style="font-size: 13px; margin-top: -1px; color: rgb(57, 57, 58);">Electronics Category</a></li>
+        <li ><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Boi Mela 2024</a></li>
+        <li><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Islamic Book</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Stationery</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Pre Order</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Foreign Books</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Best Selling</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Extra Discount</a></li>
+        <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Stationery</a></li>     
+      </ul>
+  </div> 
+  <div class="col-md-2">
+    <h6 style=" margin-top: 30px; margin-left: 17px;" >Products</h6>
+    <ul>
+      <li style="font-size: 13px; "><a href="#" class="text-dark text-decoration-none ">Authors</a></li>
+      <li ><a href="#" class="text-decoration-none " style="font-size: 13px; margin-top: -1px; color: rgb(57, 57, 58);">Publishers</a></li>
+      <li ><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">List</a></li>
+      <li><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Reviews</a></li>
+    </ul>
+    <h6 style=" margin-top: 30px; margin-left: 17px;" >Support</h6>
+    <ul>
+      <li style="font-size: 13px; "><a href="#" class="text-dark text-decoration-none ">Order Track</a></li>
+      <li ><a href="#" class="text-decoration-none " style="font-size: 13px; margin-top: -1px; color: rgb(57, 57, 58);">Contact Us</a></li>
+      <li ><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Find My Product</a></li>
+      <li><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Customer FAQ</a></li>
+      <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Stationery</a></li>
+      <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Help Desk</a></li>
+      <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Writer/Publisher Request</a></li>
+      <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Retailer Request</a></li>   
+    </ul>
+</div>  
+<div class="col-md-2">
+  <h6 style=" margin-top: 30px; margin-left: 15px;" >Get to know us</h6>
+  <ul>
+    <li style="font-size: 13px; "><a href="#" class="text-dark text-decoration-none ">About Us</a></li>
+    <li ><a href="#" class="text-decoration-none " style="font-size: 13px; margin-top: -1px; color: rgb(57, 57, 58);">Site Map</a></li>
+  </ul>
+  <h6 style=" margin-top: 30px; margin-left: 17px;" >Policies</h6>
+  <ul>
+    <li style="font-size: 13px; "><a href="#" class="text-dark text-decoration-none ">Order Track</a></li>
+    <li ><a href="#" class="text-decoration-none " style="font-size: 13px; margin-top: -1px; color: rgb(57, 57, 58);">Terms of Use</a></li>
+    <li ><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Privacy Policy</a></li>
+    <li><a href="#" style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Happy Return Policy</a></li>
+    <li><a href="#"style="font-size: 13px; text-decoration: none; margin-top: -1px; color: rgb(57, 57, 58);">Refund Policy</a></li>
+  </ul>
+</div>  
+<div class="col-md-2">
+  <h6 style=" margin-top: 30px; margin-left: 3px; margin-bottom: 20px;" >Join us</h6>
+  <i class="fa-brands fa-facebook" style="font-size: 30px; margin-right: 6px;"></i>
+  <i class="fa-brands fa-twitter" style="font-size: 30px;margin-right: 6px;"></i>
+  <i class="fa-brands fa-linkedin"style="font-size: 30px;margin-right: 6px;""></i>
+  <i class="fa-brands fa-whatsapp"style="font-size: 30px;margin-right: 6px;"></i>
+  <i class="fa-brands fa-instagram"style="font-size: 30px;margin-right: 6px;""></i>
+  <i class="fa-brands fa-youtube"style="font-size: 30px;margin-right: 6px;""></i>
+ </div>
+
+
+
+<footer class="footer">
+  <p>We accept the following payment methods:</p>
+  <div class="payment-methods">
+    <img src="Book/bkash-removebg-preview.png" alt="Visa">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+    <img src="Book/nagad-removebg-preview.png" alt="PayPal">
+    <img src="Book/nagad-removebg-preview.png" alt="American Express">
+  </div>
+  <p>&copy; 2025 Your Company Name. All rights reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
